@@ -12,7 +12,3 @@ I turn raw data into models and insights that support business decisions, across
 **EV Charging Network – Milan Digital Twin**
 Data pipeline and stochastic simulation of Milan's public EV charging network to find the most profitable areas · *Python, MongoDB Atlas, Neo4j*
 
-### Contacts
-
-- [LinkedIn](https://linkedin.com/in/fabio-signati)
-- fabio.signati1@gmail.com
