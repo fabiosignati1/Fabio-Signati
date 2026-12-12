@@ -7,13 +7,6 @@ I turn raw data into models and insights that support business decisions, across
 - Data Analyst intern at MM SpA: regulatory reporting and benchmarking for Milan's integrated water service
 - Open to roles in **Data Analytics**, **Data Science** and **AI for Business**
 
-### Tech stack
-
-- **Languages:** Python, R, SQL
-- **Databases:** MongoDB, Neo4j
-- **Cloud & Big Data:** AWS, Databricks
-- **BI & Visualisation:** Power BI, Tableau
-
 ### Featured project
 
 **EV Charging Network – Milan Digital Twin**
